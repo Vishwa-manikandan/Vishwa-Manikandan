@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="360" viewBox="0 0 1080 360" font-family="Arial,Helvetica,sans-serif">
-<title>Vishwa Manikandan — AI engineer and product designer</title>
+<title>Vishwa Manikandan — AI engineer and full-stack developer</title>
 <desc>A white dot-matrix flower opens from a bud and folds back into itself.</desc>
 <defs><pattern id="s0" width="1" height="1" patternUnits="userSpaceOnUse"><rect x="0.415" y="0.415" width="0.17" height="0.17" fill="#222"/></pattern><pattern id="s1" width="1" height="1" patternUnits="userSpaceOnUse"><rect x="0.355" y="0.355" width="0.29" height="0.29" fill="#777"/></pattern><pattern id="s2" width="1" height="1" patternUnits="userSpaceOnUse"><rect x="0.285" y="0.285" width="0.43" height="0.43" fill="#aaa"/></pattern><pattern id="s3" width="1" height="1" patternUnits="userSpaceOnUse"><rect x="0.215" y="0.215" width="0.57" height="0.57" fill="#ddd"/></pattern><pattern id="s4" width="1" height="1" patternUnits="userSpaceOnUse"><rect x="0.130" y="0.130" width="0.74" height="0.74" fill="#fff"/></pattern></defs>
 <rect width="1080" height="360" rx="20" fill="#050505"/>
 <g fill="white">
-<text x="44" y="79" font-size="18" font-weight="700" fill="#cecece" style="font-family:monospace;letter-spacing:2px">AI ENGINEER / PRODUCT DESIGNER</text>
+<text x="44" y="79" font-size="18" font-weight="700" fill="#cecece" style="font-family:monospace;letter-spacing:2px">AI ENGINEER / FULL-STACK DEVELOPER</text>
 <text x="41" y="166" font-size="65" font-weight="700" letter-spacing="-3">Vishwa Manikandan</text>
 <text x="44" y="235" font-size="30">I build AI tools that show their work</text>
 <text x="44" y="275" font-size="30">and ask before taking action.</text>

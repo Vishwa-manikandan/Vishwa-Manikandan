@@ -1,20 +1,47 @@
-![Vishwa Manikandan — AI engineer and product designer](intro.svg)
+![Vishwa Manikandan — AI engineer and full-stack developer](intro.svg)
 
-## Selected projects
+**Open to remote roles in applied AI, backend engineering and full-stack product development.**
 
-[![Infra-Ops — Trace a failing service. Approve the restart.](agentic-infra-ops.svg)](https://github.com/Vishwa-manikandan/agentic-infra-ops)
+I work in Python and TypeScript, from the services that run an agent to the screens where people review its decisions. My product design background shapes how I show evidence, explain uncertainty and let people intervene.
 
-**[Infra-Ops ↗](https://github.com/Vishwa-manikandan/agentic-infra-ops)** · Prometheus and Loki supply the evidence for a proposed restart.
+[Engineering résumé](RESUME.md) · [Explore a service failure](https://github.com/Vishwa-manikandan/agentic-infra-ops/blob/main/ENGINEERING_DECISIONS.md) · [Compare rules with an LLM](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams/blob/main/eval/THREADS.md)
 
-[![Orbit AI — Turn an email into a calendar invite.](orbit-ai.svg)](https://github.com/Vishwa-manikandan/orbit-ai)
+## Selected work
 
-**[Orbit AI ↗](https://github.com/Vishwa-manikandan/orbit-ai)** · A Gmail and Calendar assistant that waits for approval before sending or scheduling.
+[![Infra-Ops — investigate a service failure and review a restart](agentic-infra-ops.svg)](https://github.com/Vishwa-manikandan/agentic-infra-ops)
 
-[![Securebox — Find risky code. Review the fix.](Secure-Box.svg)](https://github.com/Vishwa-manikandan/Secure-Box)
+**[Infra-Ops](https://github.com/Vishwa-manikandan/agentic-infra-ops)** · Python, LangGraph, Ollama, Docker
 
-**[Securebox ↗](https://github.com/Vishwa-manikandan/Secure-Box)** · Review findings from a repository or ZIP without running the code.
+A checkout service keeps failing. The agent checks its diagnosis against logs, asks an operator before restarting and waits for two healthy readings before closing the incident.
 
-[![Auto-Reporter — Turn team chats into a status report.](auto-reporter-slack-teams.svg)](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams)
+[Incident walkthrough](https://github.com/Vishwa-manikandan/agentic-infra-ops/blob/main/ENGINEERING_DECISIONS.md) · [Investigation code](https://github.com/Vishwa-manikandan/agentic-infra-ops/blob/main/infraops/agent/graph.py) · [Run the demo](https://github.com/Vishwa-manikandan/agentic-infra-ops#try-it)
 
-**[Auto-Reporter ↗](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams)** · Trace each decision, bug and blocker back to the original Slack message.
+---
 
+[![Auto-Reporter — extract blockers and actions from Slack](auto-reporter-slack-teams.svg)](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams)
+
+**[Auto-Reporter](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams)** · FastAPI, PostgreSQL, Slack, Ollama
+
+On 25 synthetic Slack threads, the rules matched every expected label and owner in **20 threads**. A single Llama 3.2 run matched **14**. The model caught four cases the rules missed.
+
+[Inspect the disagreements](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams/blob/main/eval/THREADS.md) · [Try the offline demo](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams#try-it-offline) · [Scoring code](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams/blob/main/eval/run_eval.py)
+
+---
+
+[![Orbit AI — approve email and calendar actions](orbit-ai.svg)](https://github.com/Vishwa-manikandan/orbit-ai)
+
+**[Orbit AI](https://github.com/Vishwa-manikandan/orbit-ai)** · TypeScript, Next.js, Convex, Playwright
+
+What happens if you approve a draft on your phone and laptop at once? Orbit checks the draft version and claims the send on the server so the second request cannot send the same draft again.
+
+[Follow a double approval](https://github.com/Vishwa-manikandan/orbit-ai/blob/main/ENGINEERING_DECISIONS.md) · [Send logic](https://github.com/Vishwa-manikandan/orbit-ai/blob/main/convex/google.ts) · [Browser tests](https://github.com/Vishwa-manikandan/orbit-ai#tests)
+
+---
+
+[![Securebox — inspect risky code and review proposed patches](Secure-Box.svg)](https://github.com/Vishwa-manikandan/Secure-Box)
+
+**[Securebox](https://github.com/Vishwa-manikandan/Secure-Box)** · Python, FastAPI, SQLAlchemy, React
+
+Securebox applies approved edits to a private copy and scans it again. The report distinguishes what the scan verified from what still needs application tests.
+
+[Review a patch](https://github.com/Vishwa-manikandan/Secure-Box/blob/main/ENGINEERING_DECISIONS.md) · [Architecture](https://github.com/Vishwa-manikandan/Secure-Box/blob/main/docs/ARCHITECTURE.md) · [Test instructions](https://github.com/Vishwa-manikandan/Secure-Box#tests)
