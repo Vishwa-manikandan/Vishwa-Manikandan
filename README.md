@@ -1,8 +1,12 @@
 ![Vishwa Manikandan — AI engineer and full-stack developer](intro.svg)
 
-**Open to remote roles in applied AI, backend engineering and full-stack product development.**
+**Available for freelance debugging and remote engineering roles in applied AI, backend and full-stack development.**
 
-I work in Python and TypeScript, from the services that run an agent to the screens where people review its decisions. My product design background shapes how I show evidence, explain uncertainty and let people intervene.
+I help teams track down unreliable AI responses, failing API calls and broken user flows in Python and TypeScript. I start with one reproducible failure and deliver a focused patch, a regression test and a short explanation of what went wrong.
+
+**Have a bug to investigate?** Send the expected result, what happened instead and a sanitized example through the platform where you found me. Please leave out credentials and customer data.
+
+[See my Python CLI tests in an open Constare PR](https://github.com/ramnnn2006/constare/pull/132) · [See how Orbit handles duplicate approvals](https://github.com/Vishwa-manikandan/orbit-ai/blob/main/ENGINEERING_DECISIONS.md)
 
 [Engineering résumé](RESUME.md) · [Explore a service failure](https://github.com/Vishwa-manikandan/agentic-infra-ops/blob/main/ENGINEERING_DECISIONS.md) · [Compare rules with an LLM](https://github.com/Vishwa-manikandan/auto-reporter-slack-teams/blob/main/eval/THREADS.md)
 
